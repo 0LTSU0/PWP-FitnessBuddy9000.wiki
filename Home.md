@@ -5,4 +5,4 @@
 |Author 1 name| Lauri Sundelin|                 
 |Author 2 name| Jouni Annamaa|                
 |Author 3 name| Lassi Tölli|                             
-|Evaluation mode |      |                   
+|Evaluation mode | Multiple deliverables|                   
