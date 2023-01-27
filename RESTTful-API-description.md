@@ -97,6 +97,8 @@ Users themselves will have profiles containing some basic information on them as
 
 In more general terms, the point of the API is to allow the users to edit and get their “profile” information as well as allow them to post, edit and get their exercise records. In the diagram below, a basic overview of what the API can give access to and how, is visualized. The direction of the arrow represents approximately to which direction information would flow with each type of action.
 
+[[/uploads/dl1_diag.png|diagram]]
+
 ![kuva](https://user-images.githubusercontent.com/55877194/215103854-592b5548-d3f8-45d3-8fb1-008277804a8c.png)
 ---
 
