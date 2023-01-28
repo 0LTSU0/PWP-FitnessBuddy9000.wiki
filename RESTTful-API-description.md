@@ -114,7 +114,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+This API could be used by anyone who has a connection to it. For example, a service could develop a smart watch that tracks different metrics from an exercise and it needs the data to be more readable. Our API could work as data analyzer and the service just needs to show the data how they want it. A client could use the API to store their personal workout data and see their progression. 
 
 
 
@@ -135,8 +135,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ---
 
 
-
-:pencil2: *Write your text here*
+Google Fit is a REST API that lets you use health data in their fitness store from any platforms apps. The fitness store is a central cloud repository service where all sorts of apps and devices can store their data.  
 
 ---
 
