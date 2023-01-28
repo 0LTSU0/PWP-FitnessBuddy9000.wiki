@@ -147,8 +147,8 @@ Strava: Run, Ride, Hike: https://play.google.com/store/apps/details?id=com.strav
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|API uses|Jouni Annamaa|0.5h| 
+|Related Work|Jouni Annamaa|0.5h| 
 |||| 
 |||| 
 |||| 
