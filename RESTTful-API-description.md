@@ -134,8 +134,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
+Google Fit is a REST API that lets you use health data in their fitness store from any platforms apps. The fitness store is a central cloud repository service where all sorts of apps and devices can store their data. The sensor framework offers a high-level easy to work with representations for different data types, -points, -sources, datasets, and sessions.
+Google Fit REST API is being used by a number of different Android apps. Apart from their own Google Fit application, Strava, a social fitness app for running and cycling uses this API. The Strava app seems to post the gathered Fitness info and utilizes the API. The health and fitness info consist of users medical records or symptoms and information about their fitness. Additionally, it seems to get the same fitness information and shows the users stats in a graph in the users profile.
 
-Google Fit is a REST API that lets you use health data in their fitness store from any platforms apps. The fitness store is a central cloud repository service where all sorts of apps and devices can store their data.  
+Google Fit: https://developers.google.com/fit/overview (Accessed 28.1.2023)
+Strava: Run, Ride, Hike: https://play.google.com/store/apps/details?id=com.strava&hl=en_GB (Accessed 28.1.2023)
 
 ---
 
