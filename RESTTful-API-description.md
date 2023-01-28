@@ -114,7 +114,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-This API could be used by anyone who has a connection to it. For example, a service could develop a smart watch that tracks different metrics from an exercise and it needs the data to be more readable. Our API could work as data analyzer and the service just needs to show the data how they want it. A client could use the API to store their personal workout data and see their progression. 
+This API could be used by anyone who is interested in fitness. For example, a service could develop a smart watch that tracks different metrics from an exercise and it needs the data to be more readable. Our API could work as data analyzer and the service just needs to show the data how they want it. A client could use the API to store their personal workout data and see their progression. 
 
 
 
