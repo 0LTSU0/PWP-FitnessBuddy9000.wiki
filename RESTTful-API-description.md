@@ -150,5 +150,5 @@ Strava: Run, Ride, Hike: https://play.google.com/store/apps/details?id=com.strav
 |API uses|Jouni Annamaa|0.5h| 
 |Related Work|Jouni Annamaa|0.5h| 
 |API concepts|Lauri Sundelin|1h| 
-|||| 
+|Overview|Lassi Tölli|1h| 
 |||| 
