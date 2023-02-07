@@ -82,12 +82,27 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|Exercise|
-|id|||||| 
-|name|||||| 
-|duration||||||
-|date||||||
-|user_id||||||
+|**Exercise**|
+|id|key attribute|int|exercise id|unique|primary key| 
+|name|non key attribute|string|exercise name|unique|| 
+|duration|?|float|duration of exercise|not unique||
+|date|?|datetime|day of the exercise|not unique||
+|user_id|key attribute|int|user id|unique|foreign key|
+
+|**User**|
+|id|key attribute|int|user id|unique|primary key| 
+|name|non key attribute|string|user's name|unique|| 
+|email|derived attribute|string|user's email|not unique||
+|age|?|int|user's age|not unique||
+|user_creation_date|?|datetime|the day user was created|not unique||
+
+|**Measurements**|
+|id|key attribute|int|measurements id|unique|primary key| 
+|date|non key attribute|datetime|measurements date|not unique|| 
+|weight|non key attribute|float|user's weight|not unique||
+|calories_in|?|int|calories eaten|not unique||
+|calories_out|?|int|calories burned|not unique||
+|user_id|key attribute|int|user id|unique|foreign key|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
