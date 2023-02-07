@@ -95,8 +95,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |id|key attribute|int|user id|unique|primary key| 
 |name|non key attribute|string|user's name|not unique|| 
 |email|derived attribute|string|user's email|not unique||
-|age|?|int|user's age|not unique||
-|user_creation_date|?|datetime|the day user was created|not unique||
+|age|derived attribute|int|user's age|not unique||
+|user_creation_date|derived attribute|datetime|the day user was created|not unique||
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
