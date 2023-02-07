@@ -89,6 +89,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |date|?|datetime|day of the exercise|not unique||
 |user_id|key attribute|int|user id|unique|foreign key|
 
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |**User**|
 |id|key attribute|int|user id|unique|primary key| 
@@ -97,6 +98,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |age|?|int|user's age|not unique||
 |user_creation_date|?|datetime|the day user was created|not unique||
 
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |**Measurements**|
 |id|key attribute|int|measurements id|unique|primary key| 
