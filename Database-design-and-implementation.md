@@ -82,9 +82,12 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Exercise|
+|id|||||| 
+|name|||||| 
+|duration||||||
+|date||||||
+|user_id||||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
