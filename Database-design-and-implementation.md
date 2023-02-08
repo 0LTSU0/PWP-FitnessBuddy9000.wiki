@@ -110,6 +110,14 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
+In this project, we use a basic database that consists of three tables. The User table and the Exercise table have a one to many relationship, as a user can have many exercises and one exercise is tied to a user. User table and Measurements table have a one to many relationship, as one person can make many measurements but one measurement is tied to a user. 
+
+The Exercise table holds the basic information of a exercise, such as id. name of exercise, how long the user did the exercise, when the user did the exercise, and the foreign key user id that ties the correct user to a correct exercise. 
+
+The User table is for maintaining basic user information. This could be any information, but we chose to have basic id that works as a primary key, name of the user, email for possibly contacting the user if they, for example, want to change their password, age, and the user creation date.
+
+The Measurements table also has its measurement id  as the primary key and the user id as a foreign key. The measurements consist of date of the measurement, users weight, calories eaten during day, and calories burnt in day. 
+
 ---
 
 ## Database implementation
