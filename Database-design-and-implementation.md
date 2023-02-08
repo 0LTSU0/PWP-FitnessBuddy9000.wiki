@@ -85,7 +85,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Exercise**|
 |id|key attribute|int|exercise id|unique|primary key| 
 |name|non key attribute|string|exercise name|unique|| 
-|duration|?|float|duration of exercise|not unique||
+|duration|?|int|duration of exercise|not unique||
 |date|?|datetime|day of the exercise|not unique||
 |user_id|key attribute|int|user id|unique|foreign key|
 
