@@ -116,7 +116,7 @@ The Exercise table holds the basic information of a exercise, such as id. name o
 
 The User table is for maintaining basic user information. This could be any information, but we chose to have basic id that works as a primary key, name of the user, email for possibly contacting the user if they, for example, want to change their password, age, and the user creation date.
 
-The Measurements table also has its measurement id  as the primary key and the user id as a foreign key. The measurements consist of date of the measurement, users weight, calories eaten during day, and calories burnt in day. 
+The Measurements table also has its measurement id  as the primary key and the user id as a foreign key. The measurements consist of date of the measurement, users weight, calories eaten during day, and calories burnt during the day. 
 
 ---
 
