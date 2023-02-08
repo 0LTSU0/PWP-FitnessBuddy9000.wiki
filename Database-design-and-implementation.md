@@ -84,10 +84,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |**Exercise**|
 |id|key attribute|int|exercise id|unique|primary key| 
-|name|non key attribute|string|exercise name|unique|| 
-|duration|?|int|duration of exercise|not unique||
+|name|non key attribute|string|exercise name (e.g. "jogging")|not unique|| 
+|duration|?|int|duration of exercise in minutes|not unique||
 |date|?|datetime|day of the exercise|not unique||
-|user_id|key attribute|int|user id|unique|foreign key|
+|user_id|key attribute|int|user id|not unique|foreign key|
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -106,7 +106,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |weight|non key attribute|float|user's weight|not unique||
 |calories_in|?|int|calories eaten|not unique||
 |calories_out|?|int|calories burned|not unique||
-|user_id|key attribute|int|user id|unique|foreign key|
+|user_id|key attribute|int|user id|not unique|foreign key|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
