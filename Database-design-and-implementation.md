@@ -83,30 +83,30 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |**Exercise**|
-|id|key attribute|int|exercise id|unique|primary key| 
-|name|non key attribute|string|exercise name (e.g. "jogging")|not unique|| 
-|duration|?|int|duration of exercise in minutes|not unique||
-|date|?|datetime|day of the exercise|not unique||
-|user_id|key attribute|int|user id|not unique|foreign key|
+|id|int|-|exercise id|unique, required|primary key| 
+|name|string|max length 64|exercise name (e.g. "jogging")|not unique, required|| 
+|duration|float|>= 0|duration of exercise in minutes|not unique||
+|date|datetime|-|day of the exercise|not unique, required||
+|user_id|int|-|user id|not unique, required|foreign key|
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |**User**|
-|id|key attribute|int|user id|unique|primary key| 
-|name|non key attribute|string|user's name|not unique|| 
-|email|derived attribute|string|user's email|not unique||
-|age|derived attribute|int|user's age|not unique||
-|user_creation_date|derived attribute|datetime|the day user was created|not unique||
+|id|int|-|user id|unique, required|primary key| 
+|name|string|max length 64|user's name|not unique, required|| 
+|email|string|max length 64|user's email|not unique, required||
+|age|float|>= 0|user's age|not unique, required||
+|user_creation_date|datetime|-|the day user was created|not unique, required||
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |**Measurements**|
-|id|key attribute|int|measurements id|unique|primary key| 
-|date|non key attribute|datetime|measurements date|not unique|| 
-|weight|non key attribute|float|user's weight|not unique||
-|calories_in|?|int|calories eaten|not unique||
-|calories_out|?|int|calories burned|not unique||
-|user_id|key attribute|int|user id|not unique|foreign key|
+|id|int|-|measurements id|unique, required|primary key| 
+|date|datetime|-|measurements date|not unique, required|| 
+|weight|float|>= 0|user's weight|not unique||
+|calories_in|float|>= 0|calories eaten|not unique||
+|calories_out|float|>= 0|calories burned|not unique||
+|user_id|int|-|user id|not unique, required|foreign key|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
@@ -116,7 +116,7 @@ The Exercise table holds the basic information of a exercise, such as id. name o
 
 The User table is for maintaining basic user information. This could be any information, but we chose to have basic id that works as a primary key, name of the user, email for possibly contacting the user if they, for example, want to change their password, age, and the user creation date.
 
-The Measurements table also has its measurement id  as the primary key and the user id as a foreign key. The measurements consist of date of the measurement, users weight, calories eaten during day, and calories burnt during the day. 
+The Measurements table also has its measurement id  as the primary key and the user id as a foreign key. The measurements consist of date of the measurement, user's weight, calories eaten during day, and calories burnt during the day. 
 
 ---
 
