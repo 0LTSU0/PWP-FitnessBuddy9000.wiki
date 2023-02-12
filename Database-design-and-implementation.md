@@ -118,6 +118,8 @@ The User table is for maintaining basic user information. This could be any info
 
 The Measurements table also has its measurement id  as the primary key and the user id as a foreign key. The measurements consist of date of the measurement, user's weight, calories eaten during day, and calories burnt during the day. 
 
+![fitnessbuddytable](https://user-images.githubusercontent.com/55877078/218313055-9a2909c0-8b70-4b76-8fb5-9b89e5f6f842.png)
+Database diagram
 ---
 
 ## Database implementation
