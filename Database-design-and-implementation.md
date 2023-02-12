@@ -150,7 +150,7 @@ The Measurements table also has its measurement id  as the primary key and the u
 
 ---
 
-:pencil2: *Instructions: https://github.com/0LTSU0/PWP-FitnessBuddy9000/tree/main/database*
+Instructions: https://github.com/0LTSU0/PWP-FitnessBuddy9000/tree/main/database
 
 ---
 
@@ -159,6 +159,6 @@ The Measurements table also has its measurement id  as the primary key and the u
 |:------: |:----------:|:----------------:|
 |Population script, tests and instructions|Lauri Sundelin|4h| 
 |Writing database design|Jouni Annamaa|1h| 
-|||| 
+|Database models, contribution to wiki|Lassi Tölli|1.5h| 
 |||| 
 |||| 
