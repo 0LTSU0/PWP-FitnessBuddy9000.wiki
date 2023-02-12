@@ -158,7 +158,7 @@ The Measurements table also has its measurement id  as the primary key and the u
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Population script, tests and instructions|Lauri Sundelin|4h| 
-|||| 
+|Writing database design|Jouni Annamaa|1h| 
 |||| 
 |||| 
 |||| 
