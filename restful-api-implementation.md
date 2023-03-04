@@ -56,8 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+| UserCollection| /users/        | Resource for retrieving all users and adding new user      | GET, POST         | yes    |
+| UserItem       | /users/<user:user>/     | Resource for individual users          | GET, PUT, DELETE       | yes     |
+| ExerciseCollection | /users/<user:user>/exercises/ | Resource for retrieving all user's exercises and adding new exercise  | GET, POST  | yes  |
+| ExerciseItem| /users/<user:user>/exercises/<exercise:exercise>/ | Resource for individual exercises related to specific user | GET, PUT, DELETE |yes  |
+| MeasurementsCollection| /users/<user:user>/measurements/|Resource for retrieving all user's measurements and adding new measurement| GET, POST | yes  |
+| ExerciseItem| /users/<user:user>/exercises/<exercise:exercise>/|Resource for individual measurements related to specific user|GET, PUT, DELETE |yes |
 
 ---
 
@@ -197,7 +201,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+We implemented JSON schema for all our resources. It works in a same way on all of them. First we declare what are the required fields. For example for Exercise these are "name", "date" and "user_id". Then we define props to declare what kind of inputs all the fields should take and also provide short descriptions for the fields. For example in Exercise "name" and "date" should be strings and "user_id" and "duration" should be numbers.
 
 ---
 
