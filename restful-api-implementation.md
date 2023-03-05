@@ -138,7 +138,7 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
-Implementing tests revealed some bugs with the post and put in most . Especially, datetimes showed up to be a bit problematic and they will most likely cause some issues in the future. 
+Implementing tests revealed some bugs with the post and put in most. Especially, datetimes showed up to be a bit problematic and they might cause some issues in the future. Also some errors in converters were found through tests.
 
 ---
 
@@ -157,7 +157,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-Following the rest principles, we implemented addressability through database IDs. For example, we wanted to see user 1's exercises, we can use URL "/api/users/1/exercise/". 
+Following the rest principles, we implemented addressability through database IDs. For example, we wanted to see user 1's exercises, we can use URL "/api/users/1/exercises/". 
 We followed course instructions on implementing all protocols and we believe all GET, POST, PUT, and DELETE are implemented correctly.
 Statelessness is also achieved, as we do not store any session data.
 
