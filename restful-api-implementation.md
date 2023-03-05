@@ -157,7 +157,9 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+Following the rest principles, we implemented addressability through database IDs. For example, we wanted to see user 1's exercises, we can use URL "/api/users/1/exercise/". 
+We followed course instructions on implementing all protocols and we believe all GET, POST, PUT, and DELETE are implemented correctly.
+Statelessness is also achieved, as we do not store any session data.
 
 
 ---
