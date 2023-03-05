@@ -187,7 +187,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+We implemented converters for users, measurements, and exercises. We implemented these converters, as they offer some consistency to the code. We know that we are currently only using the database IDs to identify exercises and measurements, but we will most likely fix this or remove the converters if this becomes a bigger problem.
 
 ---
 
