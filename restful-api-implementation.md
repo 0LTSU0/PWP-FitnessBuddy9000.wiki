@@ -247,7 +247,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Writing wiki, implement user resource and tests related to it|Lassi Tölli|4h| 
 |||| 
 |||| 
 |||| 
