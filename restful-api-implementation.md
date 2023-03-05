@@ -138,7 +138,7 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
-Implementing tests showed revealed some bugs with the post and put. Especially, datetimes showed up to be a bit problematic and they will most likely cause some issues in the future. 
+Implementing tests revealed some bugs with the post and put in most . Especially, datetimes showed up to be a bit problematic and they will most likely cause some issues in the future. 
 
 ---
 
@@ -158,6 +158,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 ---
 
 :pencil2: *Write your text here*
+
 
 ---
 
