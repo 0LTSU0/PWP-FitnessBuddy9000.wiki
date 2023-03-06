@@ -248,7 +248,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Writing wiki, implement user resource and tests related to it|Lassi Tölli|4h| 
-|||| 
+|Writing wiki, implemented measurement resource and tests|Jouni Annamaa|4h| 
 |||| 
 |||| 
 
