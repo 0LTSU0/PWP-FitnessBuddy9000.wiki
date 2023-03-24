@@ -117,7 +117,16 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+The chosen mediatype is MASON because it was the one introduced in exercises and integrating it to the api was relatively straightforward. The api has 3 main types of actions 1) adding new user/exercise/measurement 2) editing user/exercise/measurement and 3) deleting user/exercise/measurement. The only relation used from IANA is edit, for adding or deleting something, IANA does not seem to have any relevant link relations and thus for those custom link relations were created as follows. For example the adding methods were separated for each type for making the relations clearer.
+| Link relation                 | Use                         |
+|-------------------------------|-----------------------------|
+| fitnessbuddy:delete           | Deleting item               |
+| fitnessbuddy:add-exercise     | Adding exercise entry       |
+| fitnessbuddy:add-measurement  | Adding measurements entry   |
+| fitnessbuddy:add-user         | Create new user             |
+| fitnessbuddy:exercises-all    | Access exercises of user    |
+| fitnessbuddy:measurements-all | Access measurements of user |
+
 
 
 ---
