@@ -64,8 +64,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 :pencil2: *Draw here your state machine diagram*
 
-
-![Untitled_Diagram drawio](https://user-images.githubusercontent.com/55877078/227790731-d9aa3092-ec0b-4fa4-9d6d-3e86f391010a.png)
+![linkrelations](https://user-images.githubusercontent.com/55877751/227965139-c311d09d-2ca8-4ac1-854c-8b71e7e4b36c.png)
 
 ---
 
