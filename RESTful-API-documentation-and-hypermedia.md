@@ -137,7 +137,7 @@ Connectedness can be seen in the "Resource relations" graph. The entry point of 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|API documentation|Lassi Tölli|3h| 
 |||| 
 |||| 
 |||| 
