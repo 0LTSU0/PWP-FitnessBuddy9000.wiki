@@ -129,7 +129,7 @@ Connectedness can be seen in the "Resource relations" graph. The entry point of 
 | fitnessbuddy:add-user         | Create new user             |
 | fitnessbuddy:exercises-all    | Access exercises of user    |
 | fitnessbuddy:measurements-all | Access measurements of user |
-
+| fitnessbuddy:users-all        | Access list of users        |
 
 
 ---
