@@ -139,5 +139,5 @@ Connectedness can be seen in the "Resource relations" graph. The entry point of 
 |:------: |:----------:|:----------------:|
 |API documentation|Lassi Tölli|3h| 
 |Hypermedia and API documentation|Lauri Sundelin|4h| 
-|||| 
+|Wiki writing|Jouni Annamaa|3h| 
 |||| 
