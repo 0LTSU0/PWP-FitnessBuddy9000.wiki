@@ -182,7 +182,7 @@ You must provide a description of the service. You must clarify which are the go
 
 We implemented a similar kind of worker that was introduced in exercise 4 as our auxiliary service. The purpose of the service is to calculate certain statistics from the user's data. As an input the service will get json body that includes all the user's exercise and measuremnt data and some controls. The worker then calculates the following statistics from the input data:  total amount of exercises, average number of exercises per day, average number of calories burnt and eaten per day. After the worker has generated the statistics it sends a POST request to the URL which is retvieved from the controls of the input body. 
 
-The interaction between both client and the API is done through the RabbitMQ message broker provided by the course staff. All our three components are connected to the RabbitMQ instance meant for our team. We have declared a task queue for generating new tasks. When the client wants to get updated statistics the API sends a new task to this queue. The worker listens to this queue and whenever a new task is notified the worker starts to do its thing.
+The interaction between both client and the API is done through the RabbitMQ message broker provided by the course staff. All our three components are connected to the RabbitMQ instance meant for our team. We have declared a task queue for generating new user statistics. When the client wants to get updated statistics it informs the API by sendind a GET request to /api/{user}/stats/. The API then sends a new task to the queue. The worker listens to this queue and whenever a new task is notified the worker starts to do its thing.
 
 ---
 
