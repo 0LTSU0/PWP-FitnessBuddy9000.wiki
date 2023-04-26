@@ -101,7 +101,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+![screen_work_flow](https://user-images.githubusercontent.com/55877751/234503740-fd78403f-6cb2-43ba-b5fa-d542c36c6098.png)
+
 
 ---
 
@@ -121,7 +122,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+![real_screen_work_flow](https://user-images.githubusercontent.com/55877751/234504705-e641f408-c771-45a3-a88c-bdbf45d6c9d0.png)
+
 
 ## Client implementation
 
