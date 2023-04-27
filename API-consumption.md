@@ -59,7 +59,7 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+The client application allows user to post exercise and measurement entries as well as get statistics based on saved records. The API serves two purposes for this application; it is used to store/get users data and to calculating statistics. Because the API does not implement authentication, the client allows using it as any user stored in the database. 
 
 ---
 
@@ -79,9 +79,9 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
+![kuva](https://user-images.githubusercontent.com/55877194/234837061-c43f5c23-c2fc-4066-8de8-43064e4f9cdf.png)
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
-
+There are three main use cases, posting measurements and exercise records as well as requesting stats. The stats are sent to client over pika while other actions happen over HTTP methods corresponding to controls shown in the figure.
 ---
 
 
