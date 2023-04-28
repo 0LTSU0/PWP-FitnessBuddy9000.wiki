@@ -202,7 +202,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: *Put your diagram here*
+
+![Untitled Diagram drawio(8)](https://user-images.githubusercontent.com/55877078/235128483-81bf9eef-f6ca-4d62-a052-1a4ff19f0dee.png)
 
 ---
 ## Auxiliary service implementation
