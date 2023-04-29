@@ -55,7 +55,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+A huge imporvement to our API could be done by implementing caching and authentication. These were both briefly introduced during the course. Caching would improve the API's effectiveness a lot since retvieving data from the server would become overall faster. In our current API anyone can check any user's data by just making a GET request to any of our URLs. With proper authentication we would be able to restrict this. For example a certain user's data would be only available to the user itself and the server admin. Both of these improvements are present in most of the real world API's but they not that important for our toy project.
+
+The client could be improved by automatizing the methods that send data to the API. This could for example be a mobile app that was connected to the user's sportwatch. This way the data that the sportwatch automatically collects could be sent to the API. This data would probably include user's calories, sleep schedule, heart rate and any exercises the user has logged. The amount of trackable attributes could also be increased in the API since most of the sportwatches track a lot of different data that is not currently present in our API. For example the sleep schedule and user's heart rate.
 
 ---
 
