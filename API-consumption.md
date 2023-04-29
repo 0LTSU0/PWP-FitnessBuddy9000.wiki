@@ -244,7 +244,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Stats changes to API, updated docs and tests| Lassi Tölli| 7h| 
 |||| 
 |||| 
 |||| 
