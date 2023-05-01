@@ -246,6 +246,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 |:------: |:----------:|:----------------:|
 |Stats changes to API, updated docs and tests| Lassi Tölli| 7h| 
 |Client, pylint and test coverage fixes| Lauri Sundelin| 10h| 
-|||| 
+|Worker|Jouni Annamaa|7h| 
 |||| 
 |||| 
