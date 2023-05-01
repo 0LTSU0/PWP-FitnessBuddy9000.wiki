@@ -76,8 +76,8 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
+If we started this project after this course, we would have most likely changed some aspects of the design. For example, adding the caching and authentication from the get-go. Additionally, we would most likely add more functionalities to the server, such as estimating some statistics through the initial data. For example, estimate from calories consumed, calories burned, and bodyweight data the estimated daily calorie maintenance level. Lastly, we would have used more time with the client and make it prettier and draw graphs from the data. 
 
-:pencil2: *Write here your text*
 ---
 
 
