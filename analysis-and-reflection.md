@@ -117,7 +117,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Overall, this course very good. The material is good, and the exercises are relevant to the project itself. The project deadlines have enough time, and the tasks are not too demanding.
 ---
 
 ## Resources allocation
