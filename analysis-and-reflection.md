@@ -97,7 +97,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+We did not particularly feel any part was too hard to implement, as the course material and exercises are well thought out. The easiest part was most likely the implementing the deadlines two and three. These deadlines consist of implementing the database and the RESTful API.
 
 ---
 
