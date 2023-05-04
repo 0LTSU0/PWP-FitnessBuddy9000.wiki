@@ -123,7 +123,7 @@ Overall, this course very good. The material is good, and the exercises are rele
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|lessons learnt, comments about the project, comments about the course|Jouni Annamaa|2h| 
 |||| 
 |||| 
 |||| 
