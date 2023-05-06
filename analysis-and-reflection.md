@@ -124,7 +124,7 @@ Overall, this course very good. The material is good, and the exercises are rele
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |lessons learnt, comments about the project, comments about the course|Jouni Annamaa|2h| 
-|||| 
+|Writing wiki|Lassi Tölli|1h| 
 |||| 
 |||| 
 |||| 
