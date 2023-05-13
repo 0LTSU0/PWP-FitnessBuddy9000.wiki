@@ -59,7 +59,7 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-The client application allows user to post exercise and measurement entries as well as get statistics based on saved records. The API serves two purposes for this application; it is used to store/get users data and to calculating statistics. Because the API does not implement authentication, the client allows using it as any user stored in the database. 
+The client application allows user to post exercise and measurement entries as well as get statistics based on saved records. It is alos possible to edit user's information or even delete the selected user. The API serves two purposes for this application; it is used to store/get users data and it helps the worker in calculating statistics. Because the API does not implement authentication, the client allows using it as any user stored in the database. 
 
 ---
 
