@@ -100,8 +100,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
-
-![screen_work_flow](https://user-images.githubusercontent.com/55877751/234503740-fd78403f-6cb2-43ba-b5fa-d542c36c6098.png)
+![gui](https://github.com/0LTSU0/PWP-FitnessBuddy9000/assets/55877751/4f0d8f0f-28e1-45fe-9d70-398a58c4d02b)
 
 
 ---
@@ -122,7 +121,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-![real_screen_work_flow](https://user-images.githubusercontent.com/55877751/234504705-e641f408-c771-45a3-a88c-bdbf45d6c9d0.png)
+![new_screen_flow](https://github.com/0LTSU0/PWP-FitnessBuddy9000/assets/55877751/826db5b7-5380-48c3-882d-c92d19998b25)
+
 
 
 ## Client implementation
@@ -244,7 +244,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Stats changes to API, updated docs and tests| Lassi Tölli| 7h| 
+|Stats changes to API, updated docs and tests. Small work on client| Lassi Tölli| 9h| 
 |Client, pylint and test coverage fixes| Lauri Sundelin| 10h| 
 |Worker|Jouni Annamaa|7h| 
 |||| 
