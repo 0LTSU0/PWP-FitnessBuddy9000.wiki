@@ -81,7 +81,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ![kuva](https://user-images.githubusercontent.com/55877194/234837061-c43f5c23-c2fc-4066-8de8-43064e4f9cdf.png)
 ---
-There are three main use cases, posting measurements and exercise records as well as requesting stats. The stats are sent to client over pika while other actions happen over HTTP methods corresponding to controls shown in the figure.
+The main use cases are posting measurements and exercise records, requesting stats, editing user information and deleting current user. The stats are sent to client over pika while other actions happen over HTTP methods corresponding to controls shown in the figure.
 ---
 
 
